@@ -1,8 +1,749 @@
 * {
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
 }
 
-.banner {
+.mySlides img {
+    vertical-align: middle;
+}
+
+.slideshow-container {
+  width: 100%;
+  position: relative;
+  margin: auto;
+}
+
+.text {
+  color: #f2f2f2;
+  padding: 8px 120px;
+  position: absolute;
+  bottom: 15%;
+  width: 100%;
+  text-align: left;
+}
+
+.text h1 {
+    font-size: 50px;
+    text-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.text button {
+    border: 1px solid white;
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    padding: 15px 16px;
+    font-size: 18px;
+    transition: 1s;
+}
+
+.text button:hover {
+    background-color: white;
+    color: black;
+}
+
+.div {
     width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.newBag {
+    width: 49.5%;
+    position: relative;
+}
+
+.newBagText {
+    padding: 25px;
+    position: absolute;
+    font-family: serif;
+    font-weight: 400;
+    bottom: 15%;
+    left: 10%;
+    width: 40%;
+    text-align: left;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.newBagText h2 {
+    color: #777777;
+    font-size: 30px;
+}
+
+.newBagText h1 {
+    font-size: 32px;
+}
+
+.newBagText button {
+    border: none;
+    font-size: 18px;
+    background-color: white;
+    color: #777777;
+    border-bottom: #777777 2px solid;
+}
+
+.newBag img {
+    width: 100%;
+}
+
+.newCollection {
+    width: 49.5%;
+    position: relative;
+}
+
+.newCollection img {
+    width: 100%;
+}
+
+.trendingLooks {
+    width: 100%;
+    margin-top: 3%;
+    padding: 2% 10%;
+    justify-content: space-around;
+}
+
+.trendingLooksContent {
+    width: 100%;
+    margin: 2% 0%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.trendingLooksText h4 {
+    color: #777777;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.trendingLooksText h2 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    letter-spacing: .1em;
+    font-size: 30px;
+}
+
+.trendingLooksButton {
+    float: right;
+    display: flex;
+}
+
+.trendingLooksButton button {
+    border: none;
+    border-bottom: 2px #717171 solid;
+    color: #717171;
+    background-color: transparent;
+    font-size: 18px;
+}
+
+.look01 {
+    width: 32%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    background-image: url(../Images/product-1.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+}
+
+.look01:hover {
+    background-image: url(../Images/product-1-3.jpg);
+}
+
+.lookText {
+    margin-top: 100%;
+    width: 100%;
+    background-color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.look1text h2 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.look1text p {
+    color: #777777;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+}
+
+.lookPrice {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.look02 {
+    width: 32%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    background-image: url(../Images/product-2.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+}
+
+.look02:hover {
+    background-image: url(../Images/product-2-2.jpg);
+}
+
+.look03 {
+    width: 32%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    background-image: url(../Images/product-3.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+}
+
+.look03:hover {
+    background-image: url(../Images/product-3-3.jpg);
+}
+
+.trendingCategories {
+    width: 100%;
+    padding: 10%;
+}
+
+.trendingCategoriesText {
+    text-align: left;
+}
+
+.trendingCategoriesText h4 {
+    color: #777777;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.trendingCategoriesText h1 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    letter-spacing: .1em;
+    font-size: 30px;
+}
+
+.trendingCategoriesContent {
+    width: 100%;
+    margin: auto;
+    padding: 2% 0%;
+}
+
+.firstPics {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.dressesImg {
+    width: 23%;
+    position: relative;
+}
+
+.dressesImg img {
+    width: 100%;
+    display: block;
+}
+
+.dressesImg:hover .dressesText {
+    opacity: 1;
+    bottom: 0;
+    background-color: black;
+}
+
+.shoesImg {
+    width: 23%;
+    position: relative;
+}
+
+.shoesImg img {
+    width: 100%;
+    display: block;
+}
+
+.shoesImg:hover .dressesText {
+    opacity: 1;
+    bottom: 0;
+    background-color: black;
+}
+
+.dressesText {
+    width: 100%;
+    position: absolute;
+    bottom: -0.5rem;
+    left: 0;
+    text-align: center;
+    background-color: white;
+    color: white;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.dressesText h1 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    padding: 20px 0px;
+    font-size: 15px;
+}
+
+/* footer */
+.footer {
+    width: 100%;
+    background-color: black;
+    padding: 8%;   
+    margin-top: 10%;
+}
+
+.footerContent {
+    display: flex;
+    justify-content: space-around;
+}
+
+.company h5 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;    
+    margin: 6px 0px;
+    font-size: 15px;
+    color: #777777;   
+}
+
+.company li {
+    display: block;
+    padding: 5px 1px;
+}
+
+.company li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    text-align: left;
+    font-weight: 100;
+    transition: 1s;
+}
+
+.company li a:hover {
+    color: #777777;
+}
+
+.subscribe h5 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;    
+    margin: 6px 0px;
+    font-size: 15px;
+    color: #777777; 
+}
+
+.input {
+    background-color: transparent;
+    border: 1px solid #777777;
+    padding: 5px;
+    margin: 3px 0px;
+}
+
+.input input {
+    border: none;
+    font-size: 16px;
+    padding: 15px 16px;
+    color: white;
+    background-color: transparent;
+}
+
+.input button {
+    background-color: transparent;
+    font-size: 16px;
+    border: none;
+    border-left: 1px#777777 solid;
+    color: white;
+    padding: 15px 16px;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;  
+    transition: 1s;
+}
+
+.input button:hover {
+    background-color: white;
+    color: black;
+}
+
+.icons i {
+    color: white;
+    float: left;
+    margin: 5px;
+    font-size: 25px;
+    transition: 1s;
+}
+
+.fa-square-facebook:hover {
+    color: blue;
+}
+
+.fa-square-instagram:hover {
+    color: rgb(255, 0, 128);
+}
+
+.fa-square-twitter:hover {
+    color: aqua;
+}
+
+.fa-square-pinterest:hover {
+    color: red;
+}
+
+.region h5 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;  
+    margin: 6px 0px;
+    font-size: 15px;
+    color: #777777; 
+}
+
+.select1 select{
+    width: 100%;
+    color: white;
+    border: 1px #777777 solid;
+    margin: 5px 0px;
+    font-size: 16px;
+    padding: 15px 17px;
+    background-color: transparent;
+}
+
+.select1 option {
+    color: black;
+}
+
+.cards img {
+    width: 40px;
+    margin: 6px 3px;
+    float: left;
+}
+
+@media screen and (max-width: 1024px) {
+    .footer {
+        padding: 5%;
+    }
+
+    .footerContent {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 40px;
+    }
+
+    .company,
+    .subscribe,
+    .region {
+        width: 40%;
+    }
+
+    .input {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .input input {
+        width: 100%;
+    }
+
+    .input button {
+        width: 100%;
+        border-left: none;
+        border-top: 1px solid #777777;
+    }
+
+    .text {
+        padding: 8px 50px;
+        bottom: 10%;
+    }
+
+    .text h1 {
+        font-size: 38px;
+    }
+
+    .text button {
+        padding: 12px 14px;
+        font-size: 16px;
+    }
+
+    .div {
+        gap: 15px;
+    }
+
+    .newBag,
+    .newCollection {
+        width: 49%;
+    }
+
+    .newBagText {
+        padding: 15px;
+        width: 60%;
+        left: 5%;
+        bottom: 8%;
+    }
+
+    .newBagText h2 {
+        font-size: 23px;
+    }
+
+    .newBagText h1 {
+        font-size: 25px;
+    }
+
+    .newBagText button {
+        font-size: 16px;
+    }
+
+    .trendingLooks {
+        padding: 2% 5%;
+    }
+
+    .trendingLooksContent {
+        gap: 15px;
+    }
+
+    .look01,
+    .look02,
+    .look03 {
+        width: 32%;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .lookText {
+        margin-top: 100%;
+        padding: 10px;
+    }
+
+    .look1text h2 {
+        font-size: 16px;
+    }
+
+    .lookPrice {
+        font-size: 16px;
+    }
+
+    .trendingCategories {
+        padding: 5%;
+    }
+
+    .trendingCategoriesText h1 {
+        font-size: 26px;
+    }
+
+    .firstPics {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .dressesImg,
+    .shoesImg {
+        width: 48%;
+    }
+
+    .dressesText h1 {
+        padding: 15px 0;
+    }
+}
+
+@media screen and (min-device-width: 280px) and (max-device-width: 768px) {
+    .footer {
+        padding: 10% 7%;
+        margin-top: 15%;
+    }
+
+    .footerContent {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .company,
+    .subscribe,
+    .region {
+        width: 100%;
+    }
+
+    .company h5,
+    .subscribe h5,
+    .region h5 {
+        font-size: 14px;
+    }
+
+    .company li a {
+        font-size: 15px;
+    }
+
+    .input {
+        width: 100%;
+    }
+
+    .input input {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .input button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .icons i {
+        font-size: 23px;
+    }
+
+    .select1 select {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .cards img {
+        width: 35px;
+    }
+
+    .slideshow-container {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .slideshow-container img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+    }
+
+    .text {
+        padding: 10px 20px;
+        bottom: 8%;
+    }
+
+    .text h3 {
+        font-size: 14px;
+    }
+
+    .text h1 {
+        font-size: 28px;
+    }
+
+    .text button {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .div {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .newBag,
+    .newCollection {
+        width: 100%;
+    }
+
+    .newBagText {
+        padding: 12px;
+        width: 65%;
+        left: 5%;
+        bottom: 5%;
+    }
+
+    .newBagText h2 {
+        font-size: 18px;
+    }
+
+    .newBagText h1 {
+        font-size: 22px;
+    }
+
+    .newBagText button {
+        font-size: 14px;
+    }
+
+    .trendingLooks {
+        padding: 5%;
+        margin-top: 8%;
+    }
+
+    .trendingLooksText h4 {
+        font-size: 13px;
+    }
+
+    .trendingLooksText h2 {
+        font-size: 24px;
+    }
+
+    .trendingLooksContent {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .look01,
+    .look02,
+    .look03 {
+        width: 100%;
+        min-height: 350px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .lookText {
+        margin-top: auto;
+        padding: 12px;
+    }
+
+    .look1text h2 {
+        font-size: 16px;
+    }
+
+    .lookPrice {
+        font-size: 16px;
+    }
+
+    .trendingCategories {
+        padding: 7% 5%;
+    }
+
+    .trendingCategoriesText h4 {
+        font-size: 13px;
+    }
+
+    .trendingCategoriesText h1 {
+        font-size: 23px;
+        letter-spacing: 0.05em;
+    }
+
+    .trendingCategoriesContent {
+        padding: 4% 0;
+    }
+
+    .firstPics {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dressesImg,
+    .shoesImg {
+        width: 48%;
+    }
+
+    .dressesText h1 {
+        font-size: 13px;
+        padding: 12px 0;
+    }
 }
