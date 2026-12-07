@@ -1,0 +1,927 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Menu */
+.navbar {
+  width: 100%;
+  height: 75px;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  font-family: "Lato", sans-serif;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.logo {
+  font-family: serif;
+  font-size: 28px;
+  font-weight: 900;
+  color: #222;
+  text-decoration: none;
+  letter-spacing: 2px;
+  margin-right: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  height: 100%;
+}
+
+.nav-links > li {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links > li > a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  letter-spacing: 1px;
+  padding: 0 22px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links > li:hover > a,
+.dropdown:hover .dropbtn {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 75px;
+  left: 0;
+  width: 720px;
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+  padding: 30px 40px;
+  justify-content: space-between;
+  z-index: 999;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+}
+
+.dropdown-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+}
+
+.dropdown-column h5 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.dropdown-column a {
+  text-decoration: none;
+  color: #444;
+  font-size: 14px;
+  padding: 7px 0;
+  transition:
+    color 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.dropdown-column a:hover {
+  color: #000;
+  padding-left: 4px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  width: 0;
+  opacity: 0;
+  border: none;
+  border-bottom: 1px solid #222;
+  background: transparent;
+  padding: 5px 0;
+  font-size: 14px;
+  outline: none;
+  transition:
+    width 0.3s ease,
+    opacity 0.3s ease,
+    padding 0.3s ease;
+}
+
+.search-box.active input {
+  width: 180px;
+  opacity: 1;
+  padding: 5px 8px;
+}
+
+.search-box button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #222;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #222;
+}
+
+.background {
+    width: 100%;
+    background-image: url(../Images/slider2.jpg);
+    padding: 18% 38% 20% 38%;
+}
+
+.backgroundText {
+    background-color: #dc3545;
+    padding: 15%;
+}
+
+.backgroundText h1 {
+    color: white;
+    font-size: 55px;
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.backgroundText p {
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    color: #a3a3a3;
+}
+
+.backgroundText p span {
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: white;
+}
+
+.clothes {
+    width: 100%;
+}
+
+.clothes h4 {
+    text-align: center;
+    margin: 5% 0%;
+    font-size: 20px;
+    color: #777777;
+    text-decoration: underline;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+}
+
+.clothesText {
+    width: 40%;
+    margin:5% auto;
+    font-size: 25px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+}
+
+.clothesText p:first-child {
+    border-bottom: 1.5px solid black;
+}
+
+.clothesContainer {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+
+.blouses {
+    width: 15%;
+    background-color: #ECE8E5;
+    transition: 1s;
+}
+
+.blouses img {
+    width: 100%;
+}
+
+.blousesText {
+    text-align: center;
+    color: black;
+    margin: 4%;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+}
+
+.blouses:hover {
+    background-color: black;
+    .blousesText {
+        color: white;
+    }
+}
+
+.div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.newBag {
+    width: 49.5%;
+    position: relative;
+}
+
+.newBag img {
+    width: 100%;
+}
+
+.newBagText {
+    padding: 25px;
+    position: absolute;
+    font-family: serif;
+    font-weight: 400;
+    bottom: 15%;
+    left: 10%;
+    width: 40%;
+    text-align: left;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+}
+
+.newBagText h2 {
+    color: #777777;
+    font-size: 30px;
+}
+
+.newBagText h1 {
+    font-size: 32px;
+}
+
+.newBagText button {
+    border: none;
+    font-size: 18px;
+    background-color: white;
+    color: #777777;
+    border-bottom: #777777 2px solid;
+}
+
+.newCollection {
+    width: 49.5%;
+    position: relative;
+}
+
+.newCollection img {
+    width: 100%;
+}
+
+.trendingLooks {
+    width: 100%;
+    margin-top: 3%;
+    padding: 2% 10%;
+    justify-content: space-around;
+}
+
+.trendingLooksText h4 {
+    color: #777777;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.trendingLooksText h2 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    letter-spacing: .1em;
+    font-size: 30px;
+}
+
+.trendingLooksContent {
+    width: 100%;
+    margin: 2% 0%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.blouse {
+    width: 32%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    background-image: url(../Images/product-1.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+}
+
+.blouse:hover {
+    background-image: url(../Images/product-1-2.jpg);
+    .lookText {
+        background-color: rgba(255, 255, 255, 0.356);
+    }
+}
+
+.lookText {
+    margin-top: 100%;
+    width: 100%;
+    background-color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.look1text h2 {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.look1text p {
+    color: #777777;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+}
+
+.lookPrice {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.shoe {
+    width: 32%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    background-image: url(../Images/product-6.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+}
+
+.shoe:hover {
+    background-image: url(../Images/product-6-1.jpg);
+    .lookText {
+        background-color: rgba(255, 255, 255, 0.356);
+    }
+}
+
+.yeallowSkirt {
+    width: 32%;
+    display: flex;
+    justify-content: space-between;
+    padding: 1%;
+    background-image: url(../Images/product-3.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition: 1s;
+}
+
+.yeallowSkirt:hover {
+    background-image: url(../Images/product-3-2.jpg);
+    .lookText {
+        background-color: rgba(255, 255, 255, 0.356);
+    }
+}
+
+.trendingBrands {
+    width: 100%;
+    margin-top: 3%;
+}
+
+.trendingBrandsContent {
+    margin: auto;
+    display: flex;
+}
+
+.logo1 {
+    width: 30%;
+    margin: 1%;
+    border: 1px solid #a3a3a3;
+    transition: 1s;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+
+.logo1 img {
+    width: 100%;
+}
+
+.logo1:hover {
+    border: 1px solid black;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+}
+
+/* footer */
+.footer {
+    width: 100%;
+    background-color: black;
+    padding: 8%;   
+    margin-top: 10%;
+}
+
+.footerContent {
+    display: flex;
+    justify-content: space-around;
+}
+
+.company h5 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;    
+    margin: 6px 0px;
+    font-size: 15px;
+    color: #777777;   
+}
+
+.company li {
+    display: block;
+    padding: 5px 1px;
+}
+
+.company li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    text-align: left;
+    font-weight: 100;
+    transition: 1s;
+}
+
+.company li a:hover {
+    color: #777777;
+}
+
+.subscribe h5 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;    
+    margin: 6px 0px;
+    font-size: 15px;
+    color: #777777; 
+}
+
+.input {
+    background-color: transparent;
+    border: 1px solid #777777;
+    padding: 5px;
+    margin: 3px 0px;
+}
+
+.input input {
+    border: none;
+    font-size: 16px;
+    padding: 15px 16px;
+    color: white;
+    background-color: transparent;
+}
+
+.input button {
+    background-color: transparent;
+    font-size: 16px;
+    border: none;
+    border-left: 1px#777777 solid;
+    color: white;
+    padding: 15px 16px;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;  
+    transition: 1s;
+}
+
+.input button:hover {
+    background-color: white;
+    color: black;
+}
+
+.icons i {
+    color: white;
+    float: left;
+    margin: 5px;
+    font-size: 25px;
+    transition: 1s;
+}
+
+.fa-square-facebook:hover {
+    color: blue;
+}
+
+.fa-square-instagram:hover {
+    color: rgb(255, 0, 128);
+}
+
+.fa-square-twitter:hover {
+    color: aqua;
+}
+
+.fa-square-pinterest:hover {
+    color: red;
+}
+
+.region h5 {
+    text-align: left;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;  
+    margin: 6px 0px;
+    font-size: 15px;
+    color: #777777; 
+}
+
+.select1 select{
+    width: 100%;
+    color: white;
+    border: 1px #777777 solid;
+    margin: 5px 0px;
+    font-size: 16px;
+    padding: 15px 17px;
+    background-color: transparent;
+}
+
+.select1 option {
+    color: black;
+}
+
+.cards img {
+    width: 40px;
+    margin: 6px 3px;
+    float: left;
+}
+
+/* Responsive Navbar for Tablets & Mobile */
+@media screen and (max-width: 1024px) {
+  .dropdown-content {
+    width: 580px;
+    padding: 25px;
+  }
+
+  .background {
+    padding: 20% 20% 18%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .backgroundText {
+    padding: 12%;
+  }
+
+  .backgroundText h1 {
+    font-size: 42px;
+  }
+
+  .clothesText {
+    width: 60%;
+  }
+
+  .clothesContainer {
+    width: 90%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .blouses {
+    width: 30%;
+  }
+
+  .div {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .newBag,
+  .newCollection {
+    width: 100%;
+  }
+
+  .newBagText {
+    width: 45%;
+    padding: 20px;
+  }
+
+  .newBagText h2 {
+    font-size: 25px;
+  }
+
+  .newBagText h1 {
+    font-size: 28px;
+  }
+
+  .trendingLooks {
+    padding: 3% 5%;
+  }
+
+  .trendingLooksContent {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .blouse,
+  .shoe,
+  .yeallowSkirt {
+    width: 48%;
+  }
+
+  .trendingBrandsContent {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo1 {
+    width: 45%;
+  }
+
+  .footer {
+        padding: 5%;
+    }
+
+    .footerContent {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 40px;
+    }
+
+    .company,
+    .subscribe,
+    .region {
+        width: 40%;
+    }
+
+    .input {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .input input {
+        width: 100%;
+    }
+
+    .input button {
+        width: 100%;
+        border-left: none;
+        border-top: 1px solid #777777;
+    }
+}
+
+@media screen and (min-device-width: 280px) and (max-device-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background-color: rgba(255, 255, 255, 0.98);
+    border-bottom: 1px solid #ddd;
+    padding: 15px 5%;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links > li {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .nav-links > li > a {
+    padding: 12px 0;
+    width: 100%;
+  }
+
+  .dropdown-content {
+    position: static;
+    width: 100%;
+    flex-direction: column;
+    box-shadow: none;
+    padding: 10px 0 15px 15px;
+    gap: 20px;
+  }
+
+  .search-box.active input {
+    width: 130px;
+  }
+
+  .background {
+    padding: 30% 8% 20%;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .backgroundText {
+    padding: 10%;
+  }
+
+  .backgroundText h1 {
+    font-size: 30px;
+  }
+
+  .backgroundText p {
+    font-size: 14px;
+  }
+
+  .clothesText {
+    width: 90%;
+    margin: 8% auto;
+    font-size: 18px;
+  }
+
+  .clothesContainer {
+    width: 90%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .blouses {
+    width: 45%;
+  }
+
+  .clothes h4 {
+    margin: 8% 0;
+  }
+
+  .div {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .newBag,
+  .newCollection {
+    width: 100%;
+  }
+
+  .newBagText {
+    width: 55%;
+    padding: 12px;
+    left: 5%;
+    bottom: 8%;
+  }
+
+  .newBagText h2 {
+    font-size: 16px;
+  }
+
+  .newBagText h1 {
+    font-size: 20px;
+  }
+
+  .newBagText button {
+    font-size: 14px;
+  }
+
+  .trendingLooks {
+    padding: 5% 10%;
+    margin-top: 5%;
+  }
+
+  .trendingLooksText h2 {
+    font-size: 23px;
+  }
+
+  .trendingLooksContent {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .blouse,
+  .shoe,
+  .yeallowSkirt {
+    width: 100%;
+    background-size: contain;
+    min-height: 770px;
+  }
+
+  .lookText {
+    margin-top: auto;
+    align-self: flex-end;
+    padding: 12px;
+  }
+
+  .look1text h2,
+  .lookPrice {
+    font-size: 16px;
+  }
+
+  .look1text p {
+    font-size: 13px;
+  }
+
+  .trendingBrandsContent {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo1 {
+    width: 45%;
+  }
+
+
+  .footer {
+    padding: 10% 7%;
+    margin-top: 15%;
+   }
+
+    .footerContent {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .company,
+    .subscribe,
+    .region {
+        width: 100%;
+    }
+
+    .company h5,
+    .subscribe h5,
+    .region h5 {
+        font-size: 14px;
+    }
+
+    .company li a {
+        font-size: 15px;
+    }
+
+    .input {
+        width: 100%;
+    }
+
+    .input input {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .input button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .icons i {
+        font-size: 23px;
+    }
+
+    .select1 select {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .cards img {
+        width: 35px;
+    }
+}
